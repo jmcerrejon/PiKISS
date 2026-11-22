@@ -519,3 +519,20 @@ git pull
 ### [ ¡AYÚDAME! ]
 
 **PiKISS** crecerá de acuerdo a las peticiones de los usuarios o añadiré los scripts que considere oportunos, pero hago un llamamiento a **toda la comunidad** para compartir, mejorar o agregar nuevos scripts a los ya existentes. Que este proyecto crezca **depende de tí**.
+
+## Testing on macOS
+
+Prerequisites: Bash, Git, and ShellCheck. From the repository root, run:
+
+```bash
+bash tests/run.sh
+```
+
+The command syntax-checks every tracked `*.sh` file plus `tests/run.sh`. It runs
+ShellCheck and the shebang, helper-loader, and `check_board` safeguard contracts
+on Bash files changed since the preferred `origin/master` merge-base (or another
+usable base ref), including staged, unstaged, and untracked Bash files;
+`tests/run.sh` is always included. If no usable base ref exists, it checks only
+that local ratchet set and warns that the result is not repository-wide. It also
+runs the isolated deterministic helper behavior specs. Real Raspberry Pi
+acceptance testing remains separate.
