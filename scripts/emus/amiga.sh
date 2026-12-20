@@ -18,6 +18,7 @@ readonly BINARY_EXEC_PATH="/usr/bin/amiberry"
 readonly AMIBERRY_KEYRING="/usr/share/keyrings/amiberry-archive-keyring.gpg"
 readonly AMIBERRY_SOURCES="/etc/apt/sources.list.d/amiberry.sources"
 readonly AMIBERRY_LIST="/etc/apt/sources.list.d/amiberry.list"
+readonly AMIGAVISION_ARCHIVE_SEARCH_URL="https://archive.org/details/software?query=amigavision+for+emulators&tab=collection"
 
 runme() {
     if [[ ! -f $BINARY_EXEC_PATH ]]; then
@@ -83,6 +84,7 @@ Amiberry for Raspberry Pi
 
  · Repository: ${AMIBERRY_REPOSITORY_URL}
  · More Info: https://github.com/BlitterStudio/amiberry
+ · AmigaVision Compilation (~8GB) (games, demos...): $AMIGAVISION_ARCHIVE_SEARCH_URL
  · Kickstar ROMs & Turrican included (floppy disk).
  · Installation: apt package
  · HELP: F12 = Menu | Change your input device in the menu | Quickstart and select Disk image.
