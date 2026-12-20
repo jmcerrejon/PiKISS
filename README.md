@@ -11,398 +11,9 @@
  <a href="https://commerce.coinbase.com/checkout/71737f60-2440-488e-b413-f41e706f024b"><img height="20" src="https://estafaonline.com/wp-content/uploads/2019/02/Coinbase-logo.png" alt="Coinbase"></a>
 </p>
 
-## ⏰ Estimated hours of work so far
+## Introducing PiKISS
 
--   **1356 hours**
-
-## 💰 Total amount donated by users & sponsors
-
--   $2.805,13
-
--   I want to thank for its contributions and help: [foxhound311](https://github.com/foxhound311), [phoenixbyrd](https://github.com/phoenixbyrd), [ptitSeb](https://github.com/ptitSeb) & [Moldytzu](https://github.com/Moldytzu), Kreal (krishenriksen.dk).
-
--   **Patreons:** I want to thank **Bo Martin, Rodney Hester, CraigsBar, ** for trusting me. ❤️
-
--   Patreons supported me in the past: _Jay Edwards, Tomás Delgado, Jeremy Palmer, cxgr, Willie D Kerner Jr, Matthew Michink, Mathew Gracie, Mike A. Torevell, David J Leto, Josiah McCracken, Lohann Paterno Coutinho Ferreira._
-
--   Other users who helped me with donations are: _Ben Daghita, Timo Westphal, danoga, Roman Borowinski, Lenny Tua, Dan Suter, nunnz, Pi-Mania, Bernd Titze, Bogdan Moldovan, Thomas Wurgler, Paul Symes, George Kister, Agustino Dominguez, David Leahy, Jonathan Hodges, Mattias True, Sara J Shireman Anderson, Anthony Skiver, Shawn Mullins, Michaël Bortolin, William Norris, Jacob Ehrman, Karsten Schulz, Robert Napier, Patrick Michels, Kevin Hall, Andrew Rynd._
-
--   James Carroll as Patreon Legend. I want to thank him for his support and trust in me. ❤️
-
-## 📣 Stay tuned
-
--   📬⠀Mail: <ulysess@gmail.com>
-
--   📖⠀Blog (English & Spanish): [misapuntesde.com](https://misapuntesde.com/)
-
--   🐦⠀ X (AKA Twitter): [@ulysess10](https://x.com/ulysess10)
-
--   👾⠀Discord for suggestions & support [thanks to Pi Labs](https://discord.gg/Y7WFeC5)
-
--   👨🏻‍💻⠀LinkedIn: [es.linkedin.com/in/jmcerrejon](https://es.linkedin.com/in/jmcerrejon/)
-
--   📣⠀Mewe (Spanish): [mewe.com](https://mewe.com/group/5c6bbed8f0e71669f228c457)
-
--   💰 ⠀Patreon: <https://patreon.com/cerrejon>
-
--   💰 ⠀Paypal: <https://paypal.me/jmcerrejon>
-
-## 🤝 Contributors
-
--   [huelvayork](https://github.com/huelvayork), [mayavera](https://github.com/mayavera), [CleanMachine1](https://github.com/CleanMachine1), [kleinerm](https://github.com/kleinerm), [tx00100xt](https://github.com/tx00100xt).
-
--   Logo: grayduck
-
-## TL;DR
-
-Just type:
-
-```sh-session
-curl -sSL https://git.io/JfAPE | bash
-```
-
-## 🎥 Check what **PiKISS** can do for you on my Youtube's channel
-
--   [youtube.com > PIKISS](https://www.youtube.com/playlist?list=PLXhElW3ALmWh8p0mn1ZECawkKyF8QzNNP)
-
-## ENGLISH
-
-### [ Screenshots ]
-
-![piKiss_01](screenshots/pikiss_twisterOS_01.png)
-
-![piKiss_02](screenshots/pikiss_twisterOS_02.png)
-
-![piKiss_03](screenshots/pikiss_twisterOS_03.png)
-
-![piKiss_04](screenshots/pikiss_twisterOS_04.png)
-
-### [ ChangeLog (dd/mm/yy)]
-
-## (03/09/26)
-
-· 👌 IMPROVE > Emulators > Dolphin Wii & Gamecube Emulator.
-
-· ❌ REMOVE > AI > gemini-cli.
-
-### (07/06/26)
-
-· 📦 ADD: AI section with: gemini-cli, litert-lm, opencode.
-
-· 👌 IMPROVE > Games > Diablo I.
-
-· ❌ REMOVE > Games > Diablo II.
-
-### (25/04/26)
-
-· 👌 IMPROVE & fix > Info > Webmin.
-
-· 👌 IMPROVE & fix > Info > Lynis auditing tool.
-
-· ❌ REMOVE > Info > Check image updates. Obsolete.
-
-· ❌ REMOVE > Info > Web monitor.
-
-### (18/04/26)
-
-· 📦 ADD: Devs > OpenCode.
-
-### (30/03/26)
-
-· 👌 IMPROVE & fix: Games > Unreal Tournament 99 v469e.
-
-### (14/03/26)
-
-· 📦 ADD: Games > Cave story (NxEngine Evo) for aarch64.
-
-### (28/02/26)
-
-· 👌 IMPROVE: Install Node.js 22 when required.
-
-· 👌 IMPROVE: Vulkan detection.
-
-· 👌 IMPROVE: Others > Hangover (Wine) v11.0 for aarch64. Remove armhf support.
-
-· ❌ REMOVE: Emulators > AetherSX2 (no source code available).
-
-### (17/01/26)
-
-· 📦 ADD: Games > CatacombGL for aarch64.
-
-### (10/01/26)
-
-· 👌 IMPROVE: Games > OpenRCT2 for aarch64.
-
-### (26/12/25)
-
-· 👌 IMPROVE: Games > OpenJK (Jedi Academy) for aarch64.
-
-### (21/12/25)
-
-· 👌 IMPROVE: Games > Hexen2, Hurrican, OpenBOR, OpenFodder, Source (HL/Portal), Space Cabinet move binary URLs.
-
-### (20/12/25)
-
-· 👌 IMPROVE: Games > OpenBor v4.0 for aarch64.
-
-### (12/12/25)
-
-· 👌 IMPROVE: Others > UXPlay (Airplay Mirroring) for aarch64.
-
-### (30/11/25)
-
-· 👌 IMPROVE: Emulators > RetroArch 1.20.0 (cores supported: SNES9x, Genesis Plus GX, mGBA, Nestopia, DeSmuME).
-
-· 👌 IMPROVE: Games > JFDuke3D (Duke Nukem 3D) for aarch64 (replacing Eduke32).
-
-### (22/11/25)
-
-· 👌 IMPROVE: Games > OpenMW (Elders Scroll Morrowind) v0.51 for aarch64.
-
-· 👌 IMPROVE: Games > Shadow Warrior for aarch64.
-
-### (10/11/25)
-
-· 👌 IMPROVE: Games > Hurrican (Turrican clone) for aarch64.
-
-### (01/11/25)
-
-· 👌 IMPROVE: Games > Hexen2 (latest compilation 2025-11-01).
-
-### (12/10/25)
-
-· 👌 IMPROVE: Games > Heroes Of Might And Magic II 1.11.1.
-
-The next at the moment, it's exclusively working for _Raspberry Pi OS Booksworm Edition_:
-
-· ❌ REMOVE: Games > Heroes Of Might And Magic III.
-
-· ❌ REMOVE: Games > Hermes (Obsolete).
-
-### (11/10/25)
-
-· 📦 ADD: Games > OpenFodder (AKA Cannon Fodder).
-
-· 🐛 FIX: Games > Crispy-Doom (Adjust data extraction path)
-
-The next at the moment, it's exclusively working for _Raspberry Pi OS Booksworm Edition_:
-
-· ❌ REMOVE: Config > Vulkan 25.2.4.
-
-· ❌ REMOVE: Games > 2Ship2Harkinian.
-
-· ❌ REMOVE: Games > Alien Vs Predator.
-
-· ❌ REMOVE: Games > Diablo 2 with wine.
-
-· ❌ REMOVE: Games > GTA.
-
-· ❌ REMOVE: Games > GemRB.
-
-**NOTE:** If you found any issue with the latest _RPi OS Trixie_, please, open an issue at [GitHub Issues](https://github.com/jmcerrejon/PiKISS/issues).
-
-### (05/09/25)
-
-· 🐛 FIX: Games > 2Ship2Harkinian.
-
-· 🐛 FIX: Games > Blake Stone.
-
-· 🐛 FIX: Games > Deathrace (AKA Carmageddon).
-
-· ❌ REMOVE: Games > Zandronum (AKA DooM port). Obsolete.
-
-### (14/08/25)
-
-· 📦 ADD: Games > Dominatrix (Sin Gold).
-
-### (04/08/25)
-
-· 📦 ADD: Games > Space Cadet Pinball (3D Pinball for Windows - Space Cadet).
-
-### (25/07/25)
-
-· 📦 New: Devs > Gemini CLI.
-
-### (06/07/25)
-
-· 👌 IMPROVE: Config > Vulkan 25.1.4 & libdrm-2.4.125.
-
-### (01/06/25)
-
-· 📦 New: Games > 2 Ship 2 Harkinian (Free port of The Legend of Z3lda: Ocarina of Time.)
-
-### (24/05/25)
-
-· 👌 IMPROVE: Config > Vulkan 25.1.1 & libdrm-2.4.124.
-
-· 👌 IMPROVE: Improve helper call.
-
-· 🐛 FIX: Games > Half Life 2 (Source Engine)
-
-· 🐛 FIX: Games > Portal
-
-### (03/05/25)
-
-· 👌 IMPROVE: Emulators > Picodrive 2.0.4 for aarch64.
-
-### (29/04/25)
-
-· 📦 FIX: Games > Half Life 2 (Source Engine)
-
-### (29/03/25)
-
-· 📦 ADD: Games > DevilutionX (Diablo 1) v1.5.4 for aarch64.
-
-### (17/03/25)
-
-· 📦 ADD: Games > Dune 2 Legacy 0.96.4 for aarch64.
-
-· 📦 ADD: Games > Captain S for aarch64.
-
-· 👌 IMPROVE: Games > Fallout 2 install script.
-
-· 👌 IMPROVE: Games > Deathrace install script.
-
-· 👌 IMPROVE: Games > Blood install message.
-
-· 🐛 FIX: Games > Abbaye des Morts remove icon when uninstall.
-
-· 🐛 FIX: Games > Blake Stone runs the app when installed.
-
-· 🐛 FIX: PiKISS 64-bit OS detection message.
-
-### (16/02/25)
-
-· 👌 IMPROVE: Emulators > Caprice32 for aarch64.
-
-· 📦 ADD: Games > VVVVVV v2.4.2 for aarch64.
-
-### (09/02/25)
-
-· 👌 IMPROVE: Games > GemRB v0.9.4 for aarch64.
-
-· 👌 IMPROVE: Emulators > Amiberry (Amiga emulator) v7.0.4 for armhf/aarch64.
-
-· 🐛 FIX: PiKISS icon on Menu when install it.
-
-### (12/01/25)
-
-· 📦 ADD: Games > Portal (Source Engine) for aarch64.
-
-· 👌 IMPROVE: Games > Half Life 2 launcher script for aarch64.
-
-### (25/12/24) 🎄
-
-· 📦 ADD: Games > Half Life 2 (Source Engine) for aarch64.
-
-### (09/12/24)
-
-· 👌 IMPROVE: Emulators > Amiberry (Amiga emulator) v7.0.0-RC1 for armhf/aarch64.
-
-· 🐛 FIX: Games > Fallout.
-
-### (06/12/24)
-
-· 👌 IMPROVE: Server > Git Server.
-
-### (05/11/24)
-
-· 👌 IMPROVE: Devs > Docker.
-
-### (19/10/24)
-
-· 📦 ADD: Others > Metasploit Framework.
-
-### (01/10/24)
-
-· 📦 ADD: Games > Carmageddon (AKA Dethrace) for aarch64.
-
-· 👌 IMPROVE: Emulators > Speccy (Portable ZX-Spectrum emulator) for aarch64.
-
-### (28/09/24)
-
-· 📦 ADD: Mmedia > Spotube (Spotify Clone).
-
-· 👌 IMPROVE: Others > Wine add Hangover v9.17 for aarch64.
-
-### (06/09/24)
-
-· 👌 IMPROVE: Others > Wine add Hangover v9.15 for aarch64.
-
-· ❌ REMOVE: Others > Box86/Box64 installation (Only compilation is available).
-
-### (03/09/24)
-
-· 👌 IMPROVE: Emulation > PPSSPP v1.17.1-19410 (PSP Emulator) for aarch64.
-
-### (20/08/24)
-
-· 👌 IMPROVE: Games > Crispy-Doom 7.0.0 for aarch64.
-
-### (10/07/24)
-
-· 👌 IMPROVE: Games > Blood for aarch64.
-
-· 👌 IMPROVE: Games > Xash3D (Half Life) for aarch64. Removed armfh support.
-
-### (07/07/24)
-
-· 👌 IMPROVE: Games > Arx Libertatis for aarch64.
-
-· 🐛 FIX: Emulatos > residual.
-
-### (24/06/24)
-
-· 👌 IMPROVE: Games > Alien VS Predator for aarch64.
-
-### (23/06/24)
-
-· 👌 IMPROVE: Games > Abbaye des Morts 2.0.3 for aarch64.
-
-### (16/06/24)
-
-· 📦 ADD: Emulators > PCem for aarch64 (PCem is an emulator for old XT/AT-class PC).
-
-### (09/06/24)
-
-· 📦 ADD: Games > WipeOut for aarch64.
-
-### (28/05/24)
-
-· 👌 IMPROVE: Games > OpenClaw for aarch64.
-
-· 👌 IMPROVE: Others > UXPlay (Airplay Mirroring) armhf & aarch64.
-
-### (06/05/24)
-
-· 📦 ADD: Games > Hexen 2 for aarch64 (using engine fteqw).
-
-### (10/04/24)
-
-· 📦 ADD: Devs > SQLiteStudio.
-
-### (07/04/24)
-
-· 🐛 FIX: Emulatos > mGBA.
-
-### (02/04/24)
-
-· 📦 ADD: Games > Unreal Tournament 99.
-
-### (28/03/24)
-
-· 🐛 FIX: Config > Vulkan driver.
-
-### (15/03/24)
-
-· 👌 IMPROVE: Others > Scrcopy v2.4 with Android 15 support.
-...
-
-To see the full list of changes, read the [CHANGELOG](./CHANGELOG)
-
-## [ Introducing PiKISS ]
-
-### _"Everything that can be automated, should be automated."_
+_"Everything that can be automated, should be automated."_
 
 Installing an application on Linux is not a complex task. Sometimes you just type _sudo apt install_ and get the application installed with all of its dependencies. But... What if we need to install more than one app such as a web server or it requires many steps to complete the install process? Is it not in the official repositories? What if you want to get rid of input commands?
 
@@ -414,9 +25,58 @@ Don't despair. **PiKISS** has come to help you...
 
 **PiKISS** _(Pi Keeping It Simple, Stupid!)_ is made with _scripts (Bash)_ for _Raspberry Pi 4 & 5_ boards which has a menu that will allow you to install some applications or configure files automatically as easy as possible. The ideal stage is:
 
--   _Raspberry PI OS Desktop_ Booksworm 32-bit. 64-bit and Trixie support is comming slowly.
+-   _Raspberry PI OS Desktop_ 64-bit and Trixie (Removing armhf support progressively)
 
 The idea is to offer facilities to manage your operating system, selecting an option in a menu and answer [Yes/No]. If you need to check dependencies, install an app, modify a script at boot, add a line to a file or download other, **PiKISS** will do it for you.
+
+## Installation
+
+Just type:
+
+```sh-session
+curl -sSL https://git.io/JfAPE | bash
+```
+
+## ⏰ Estimated hours of work so far
+
+-   **1364 hours**
+
+## 💰 Total amount donated by users & sponsors
+
+-   $2.805,13
+
+-   I want to thank for its contributions and help: [foxhound311](https://github.com/foxhound311), [phoenixbyrd](https://github.com/phoenixbyrd), [ptitSeb](https://github.com/ptitSeb) & [Moldytzu](https://github.com/Moldytzu), Kreal (krishenriksen.dk).
+
+-   **Patreons:** I want to thank **Rodney Hester, CraigsBar** for trusting me. ❤️
+
+-   Patreons supported me in the past: _Jay Edwards, Tomás Delgado, Jeremy Palmer, cxgr, Willie D Kerner Jr, Matthew Michink, Mathew Gracie, Mike A. Torevell, David J Leto, Josiah McCracken, Lohann Paterno Coutinho Ferreira, Bo Martin and James Carroll as Patreon Legend. I want to thank him for his support and trust in me. ❤️_
+
+-   Other users who helped me with donations are: _Ben Daghita, Timo Westphal, danoga, Roman Borowinski, Lenny Tua, Dan Suter, nunnz, Pi-Mania, Bernd Titze, Bogdan Moldovan, Thomas Wurgler, Paul Symes, George Kister, Agustino Dominguez, David Leahy, Jonathan Hodges, Mattias True, Sara J Shireman Anderson, Anthony Skiver, Shawn Mullins, Michaël Bortolin, William Norris, Jacob Ehrman, Karsten Schulz, Robert Napier, Patrick Michels, Kevin Hall, Andrew Rynd._
+
+## 🤝 Contributors
+
+-   [huelvayork](https://github.com/huelvayork), [mayavera](https://github.com/mayavera), [CleanMachine1](https://github.com/CleanMachine1), [kleinerm](https://github.com/kleinerm), [tx00100xt](https://github.com/tx00100xt).
+
+-   Logo: grayduck
+
+## Changelog
+
+To see the full list of changes, read the [CHANGELOG](./CHANGELOG).
+
+## 🎥 Check what **PiKISS** can do for you on my Youtube's channel
+
+-   [youtube.com > PIKISS](https://www.youtube.com/playlist?list=PLXhElW3ALmWh8p0mn1ZECawkKyF8QzNNP)
+
+## Screenshots
+
+![piKiss_01](screenshots/pikiss_twisterOS_01.png)
+
+![piKiss_02](screenshots/pikiss_twisterOS_02.png)
+
+![piKiss_03](screenshots/pikiss_twisterOS_03.png)
+
+![piKiss_04](screenshots/pikiss_twisterOS_04.png)
+
 
 I included not only the ability to install, but also compile programs. Do you have problems when compiling your favorite emulator? Have you forgotten to modify a line in the source code and now you have to recompile again for 4 hours?. Laugh with **PiKISS**.
 
@@ -430,15 +90,7 @@ What some users have said about **PiKISS**:
 
 **NOTE:** 100% Free of viruses and Trojans. Not available in stores. The author of **PiKISS** is not responsible if you get bored with your _Raspberry Pi_ because everything is too easy. Online until I wish or _Internet_ is destroyed.
 
-## [ Installation ]
-
-Just type:
-
-```sh-session
-curl -sSL https://git.io/JfAPE | bash
-```
-
-## [ Data Files 🚨 ]
+## Data Files 🚨
 
 Honestly, I just want to let you get everything done without having to fight with the command line. The project has grown a lot, and the games I own and have been hosted on the internet, can't be there because of _Copyright_. I don't understand how a game that is older than 15 years old in some cases, has these so restrictive laws in some countries. Someone should do something about it.
 
@@ -446,7 +98,7 @@ Honestly, I just want to let you get everything done without having to fight wit
 
 You can share this file _magic-air-copy-pikiss.txt_ with your brother/sister if you paid half price for the game and if the laws of your country allow it.
 
-## [ Update ]
+## Update
 
 _PiKISS_ checks if new scripts are available on remote and updates them automatically, but if you want to get the latest version manually, just enter into the directory with cd PiKISS and type:
 
@@ -456,15 +108,15 @@ git pull
 
 **NOTE:** If you use another distribution other than _Raspberry OS/TwisterOS_, maybe you need to execute the next command: _git config --global http.sslVerify false_
 
-### [ HELP ME! ]
+### HELP ME!
 
 **PiKISS** grows up according to users requests or I'll append scripts that I consider necessary, but I call **to the community** to share, improve and help to add new scripts to the existing one. If the project grow, **is up to you**.
 
-## ESPAÑOL
+## ESPAÑOL 🇪🇸
 
 ## PiKISS para Raspberry Pi: Un puñado de scripts con menú para hacerte la vida más fácil
 
-### [ Presentando PiKISS ]
+### Presentando PiKISS
 
 ### _"Todo lo que pueda ser automatizado, debería estar automatizado."_
 
@@ -490,15 +142,7 @@ Lo que algunos usuarios han dicho de **PiKISS**:
 
 **NOTA:** 100% Libre de virus y troyanos. No disponible en tiendas. El autor de _PiKISS_ no se hace responsable si te aburres con tu _Raspberry Pi_ porque todo es demasiado fácil. Online hasta que me plazca o se destruya _Internet_.
 
-### [ Instalación ]
-
-Escribe en la terminal lo siguiente:
-
-```sh-session
-curl -sSL https://git.io/JfAPE | bash
-```
-
-## [ Ficheros de datos 🚨 ]
+## Ficheros de datos 🚨
 
 Sinceramente, lo único que quiero es que todo funcione sin tener que pelearme con la línea de comandos. El proyecto ha crecido mucho, y los juegos que yo poseo y que tenía alojados en internet, no pueden estar allí por motivos de _Copyright_. Tampoco entiendo como un juego que tiene más de 15 años en algunos casos, tienen estas leyes tan restrictivas en algunos países. Alguien debería hacer algo al respecto.
 
@@ -506,7 +150,7 @@ Sinceramente, lo único que quiero es que todo funcione sin tener que pelearme c
 
 Este fichero _magic-air-copy-pikiss.txt_ lo puedes compartir con tu herman@ si pagásteis a medias el juego y si las leyes de tu país lo permiten.
 
-### [ Actualizar ]
+### Actualizar
 
 _PiKISS_ comprueba si hay nuevas actualizaciones en remoto y las actualiza automaticamente, pero si quieres conseguir la última versión de forma manual, teclea en el directorio de _PiKISS_:
 
@@ -516,23 +160,25 @@ git pull
 
 **NOTA:** Si usas otra distribución que no sea _Raspberry OS/TwisterOS_ en la _Raspberry Pi_, tal vez tengas que ejecutar esta sencencia: _git config --global http.sslVerify false_
 
-### [ ¡AYÚDAME! ]
+### ¡AYÚDAME!
 
 **PiKISS** crecerá de acuerdo a las peticiones de los usuarios o añadiré los scripts que considere oportunos, pero hago un llamamiento a **toda la comunidad** para compartir, mejorar o agregar nuevos scripts a los ya existentes. Que este proyecto crezca **depende de tí**.
 
-## Testing on macOS
 
-Prerequisites: Bash, Git, and ShellCheck. From the repository root, run:
+## 📣 Stay tuned
 
-```bash
-bash tests/run.sh
-```
+-   📬⠀Mail: <ulysess@gmail.com>
 
-The command syntax-checks every tracked `*.sh` file plus `tests/run.sh`. It runs
-ShellCheck and the shebang, helper-loader, and `check_board` safeguard contracts
-on Bash files changed since the preferred `origin/master` merge-base (or another
-usable base ref), including staged, unstaged, and untracked Bash files;
-`tests/run.sh` is always included. If no usable base ref exists, it checks only
-that local ratchet set and warns that the result is not repository-wide. It also
-runs the isolated deterministic helper behavior specs. Real Raspberry Pi
-acceptance testing remains separate.
+-   📖⠀Blog (English & Spanish): [misapuntesde.com](https://misapuntesde.com/)
+
+-   🐦⠀ X (AKA Twitter): [@ulysess10](https://x.com/ulysess10)
+
+-   👾⠀Discord for suggestions & support [thanks to Pi Labs](https://discord.gg/Y7WFeC5)
+
+-   👨🏻‍💻⠀LinkedIn: [es.linkedin.com/in/jmcerrejon](https://es.linkedin.com/in/jmcerrejon/)
+
+-   📣⠀Mewe (Spanish): [mewe.com](https://mewe.com/group/5c6bbed8f0e71669f228c457)
+
+-   💰 ⠀Patreon: <https://patreon.com/cerrejon>
+
+-   💰 ⠀Paypal: <https://paypal.me/jmcerrejon>
