@@ -344,16 +344,43 @@ set_download_manager() {
 }
 
 #
-# Download a .deb and install it
-# $1 url
+# Download or copy a .deb and install it
+# $1 url or local file
 #
 download_and_install() {
-    local FILE
-    FILE=$(get_file_name_from_path "$1")
+    local DOWNLOAD_DIR DEB DATA_URL
+    local STATUS=0
 
-    download_file "$1" /tmp
-    echo -e "\nInstalling necessary custom package..." && sudo dpkg -i /tmp/"$FILE"
-    [ -e /tmp/"$FILE" ] && rm -f rm /tmp/"$FILE"
+    if ! DOWNLOAD_DIR=$(mktemp -d /tmp/pikiss-deb.XXXXXXXX); then
+        echo "Could not create the package download directory." >&2
+        return 1
+    fi
+    DEB="$DOWNLOAD_DIR/package.deb"
+
+    if [[ $1 == http://* || $1 == https://* ]]; then
+        if ! DATA_URL=$(get_valid_path "$1") || [[ -z $DATA_URL ]] ||
+            ! wget -q --show-progress -O "$DEB" -- "$DATA_URL"; then
+            echo "Package download failed: $1" >&2
+            STATUS=1
+        fi
+    elif ! cp -- "$1" "$DEB"; then
+        echo "Package copy failed: $1" >&2
+        STATUS=1
+    fi
+
+    if [[ $STATUS -eq 0 ]]; then
+        echo -e "\nInstalling necessary custom package..."
+        if ! sudo apt install -y "$DEB"; then
+            echo "Package installation failed." >&2
+            STATUS=1
+        fi
+    fi
+
+    if ! rm -f -- "$DEB" || ! rmdir -- "$DOWNLOAD_DIR"; then
+        echo "Could not clean up the package download directory: $DOWNLOAD_DIR" >&2
+        return 1
+    fi
+    return "$STATUS"
 }
 
 #
