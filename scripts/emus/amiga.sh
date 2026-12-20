@@ -2,26 +2,22 @@
 #
 # Description : Amiberry Amiga emulator
 # Author      : Jose Cerrejon Gonzalez (ulysess@gmail_dot._com)
-# Version     : 1.6.1 (09/Feb/25)
+# Version     : 1.7.0 (20/Dec/26)
 #
 # shellcheck source=../helper.sh
 . ../helper.sh || . ./scripts/helper.sh || . ../helper.sh || wget -q 'https://github.com/jmcerrejon/PiKISS/raw/master/scripts/helper.sh'
 clear
 check_board || { echo "Missing file helper.sh. I've tried to download it for you. Try to run the script again." && exit 1; }
 
-INSTALL_DIR="$HOME/Amiberry"
-AMIBERRY_VERSION="v7.0.4"
-ARCHITECTURE=$(getconf LONG_BIT)
-PACKAGES=(libsdl2-image-2.0-0 libsdl2-ttf-2.0-0 flac libserialport0 libenet7)
-RPI_MODEL=$(get_raspberry_pi_model_number)
-FILE_NAME=
-BINARY_URL="https://github.com/midwan/amiberry/releases/download/${AMIBERRY_VERSION}/amiberry-${AMIBERRY_VERSION}-debian-bookworm-arm${ARCHITECTURE}.zip"
-GITHUB_PATH="https://github.com/midwan/amiberry.git"
-KICK_FILE="https://misapuntesde.com/res/Amiga_roms.zip"
-GAME="https://www.emuparadise.me/GameBase%20Amiga/Games/T/Turrican.zip"
-ICON_URL="https://raw.githubusercontent.com/midwan/amiberry/master/data/amiberry.png"
-INPUT=/tmp/amigamenu.$$
-BINARY_EXEC_PATH="/usr/bin/amiberry"
+readonly INSTALL_DIR="$HOME/Amiberry"
+readonly PACKAGES=(curl)
+readonly KICK_FILE="https://misapuntesde.com/res/Amiga_roms.zip"
+readonly GAME="https://www.emuparadise.me/GameBase%20Amiga/Games/T/Turrican.zip"
+readonly AMIBERRY_REPOSITORY_URL="https://packages.amiberry.com/install.sh"
+readonly BINARY_EXEC_PATH="/usr/bin/amiberry"
+readonly AMIBERRY_KEYRING="/usr/share/keyrings/amiberry-archive-keyring.gpg"
+readonly AMIBERRY_SOURCES="/etc/apt/sources.list.d/amiberry.sources"
+readonly AMIBERRY_LIST="/etc/apt/sources.list.d/amiberry.list"
 
 runme() {
     if [[ ! -f $BINARY_EXEC_PATH ]]; then
@@ -37,6 +33,8 @@ uninstall() {
     read -p "Do you want to uninstall Amiberry (y/N)? " response
     if [[ $response =~ [Yy] ]]; then
         sudo apt remove -y amiberry
+        sudo rm -f "$AMIBERRY_KEYRING" "$AMIBERRY_SOURCES" "$AMIBERRY_LIST"
+        sudo apt update
         rm -rf "$INSTALL_DIR"
         if [[ -f $BINARY_EXEC_PATH ]]; then
             echo -e "I hate when this happens. I could not find the directory, Try to uninstall manually. Apologies."
@@ -57,7 +55,7 @@ post_install() {
     echo -e "\nPost install process. Just a moment..."
     downloadROM
     downloadKICK
-    echo -e "\n\nDone!. You can play typing $INSTALL_DIR/amiberry/amiberry.sh or opening the Menu > Games > Amiberry.\n"
+    echo -e "\n\nDone!. You can play typing amiberry or opening the Menu > Games > Amiberry. Go to Storage > Floppy drives, load the Turrican disk image and press Start.\n"
     runme
 }
 
@@ -73,8 +71,8 @@ downloadROM() {
 
 install() {
     install_packages_if_missing "${PACKAGES[@]}"
-    download_and_extract "$BINARY_URL" "/tmp"
-    sudo dpkg -i /tmp/amiberry*.deb
+    curl -fsSL "$AMIBERRY_REPOSITORY_URL" | sudo sh
+    sudo apt install -y amiberry
     post_install
 }
 
@@ -83,10 +81,10 @@ echo "
 Amiberry for Raspberry Pi
 =========================
 
- · Version ${AMIBERRY_VERSION}
- · More Info: https://github.com/midwan/amiberry
- · Kickstar ROMs & Turrican included.
- · Install path: $INSTALL_DIR/amiberry
+ · Repository: ${AMIBERRY_REPOSITORY_URL}
+ · More Info: https://github.com/BlitterStudio/amiberry
+ · Kickstar ROMs & Turrican included (floppy disk).
+ · Installation: apt package
  · HELP: F12 = Menu | Change your input device in the menu | Quickstart and select Disk image.
 "
 read -p "Press [ENTER] to continue..."
